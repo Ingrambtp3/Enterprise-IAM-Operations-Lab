@@ -8,5 +8,5 @@ terraform {
 }
 
 provider "azuread" {
-  tenant_id = "1f30af42-6261-4c3a-a437-30b2db0e429f"
+  tenant_id = "1f30af42-6261-4c3a-xxxx-xxxxxxxxxxxx"
 }
