@@ -10,7 +10,7 @@ resource "azuread_user" "svc_graphapi" {
   user_principal_name   = "svc.graphapi@ByteKage.onmicrosoft.com"
   display_name          = "Graph API Service Account"
   mail_nickname         = "svc.graphapi"
-  password              = "TempPassword123!"
+  password              = ""
   force_password_change = true
 }
 
