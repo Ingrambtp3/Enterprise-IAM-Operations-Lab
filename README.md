@@ -16,7 +16,7 @@ Most IAM "labs" stop at clicking through a portal. This one is built like an ope
 
 The goal is to demonstrate IAM **decision-making and operational thinking** — the judgment a hiring team actually pays for — not just feature configuration.
 
-Maintained by **Allon Ingram** ([ByteKage](https://github.com/Ingrambtp3)) — IAM Analyst / System Administrator running a 600+ user hybrid Entra ID environment in production.
+Maintained by **Allon Ingram** ([ByteKage](https://github.com/Ingrambtp3)) — a cybersecurity specialist focused on identity and access management.
 
 ---
 
